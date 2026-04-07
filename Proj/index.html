@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freshpick - Fresh Juices & Shawarma</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">🍹 Freshpick</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <div class="hamburger"></div>
+                <div class="hamburger"></div>
+                <div class="hamburger"></div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content container">
+            <h1>Freshpick</h1>
+            <p>Premium Fresh Juices & Authentic Shawarma</p>
+            <a href="menu.html" class="btn">View Menu</a>
+        </div>
+    </section>
+
+    <section id="featured" class="container">
+        <h2 class="section-title">Featured Items</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div style="background: linear-gradient(45deg, #ff6b6b, #ffd93d); height: 250px; display: flex; align-items: center; justify-content: center; border-radius: 15px; margin-bottom: 1rem;">
+                    <img src="/img/sharma.jpg" alt="">
+                </div>
+                <h3>Classic Shawarma</h3>
+                <div class="price">$8.99</div>
+                <p>Perfectly grilled chicken shawarma with fresh veggies and signature sauce.</p>
+            </div>
+            <div class="menu-item">
+                <div style="background: linear-gradient(45deg, #4ecdc4, #44a08d); height: 250px; display: flex; align-items: center; justify-content: center; border-radius: 15px; margin-bottom: 1rem;">
+<img src="/img/lemonade.jpg" alt="">                </div>
+                <h3>Fresh Lemonade</h3>
+                <div class="price">$4.99</div>
+                <p>Refreshing homemade lemonade made with fresh squeezed lemons.</p>
+            </div>
+            <div class="menu-item">
+                <div style="background: linear-gradient(45deg, #ff9ff3, #f368e0); height: 250px; display: flex; align-items: center; justify-content: center; border-radius: 15px; margin-bottom: 1rem;">
+<img src="img/R.jpg" alt="">                </div>
+                <h3>Green Detox</h3>
+                <div class="price">$5.99</div>
+                <p>Power-packed juice with spinach, kale, apple and ginger.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🍹 Freshpick</h3>
+                    <p>Fresh juices and authentic shawarma made with love every day.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="menu.html">Menu</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> hello@freshpick.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Freshpick. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+        
+        mobileMenu.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

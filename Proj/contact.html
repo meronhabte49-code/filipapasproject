@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Freshpick</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #28a745, #ff7a18);
+    color: #333;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* SECTION */
+.contact-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* CARD */
+.contact-card {
+    width: 100%;
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+/* LEFT */
+.contact-info {
+    padding: 40px;
+    color: white;
+}
+
+.contact-info h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.info-box {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.info-box i {
+    font-size: 20px;
+    margin-right: 15px;
+}
+
+/* WHATSAPP */
+.whatsapp-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #25D366;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+    background: #1ebe5d;
+}
+
+/* RIGHT FORM */
+.contact-form {
+    background: white;
+    padding: 40px;
+}
+
+.contact-form h2 {
+    margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background: #28a745;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #218838;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .contact-card {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">🍹 Freshpick</div>
+</nav>
+
+<section class="contact-section">
+
+<div class="contact-card">
+
+    <!-- LEFT SIDE -->
+    <div class="contact-info">
+        <h2>Let’s Talk 👋</h2>
+        <p>We’re here to serve you fresh juices and delicious shawarma. Reach out anytime!</p>
+
+        <div class="info-box">
+            <i class="fas fa-phone"></i>
+            <span>+256 701 020372</span>
+        </div>
+
+        <div class="info-box">
+            <i class="fas fa-envelope"></i>
+            <span>hello@freshpick.com</span>
+        </div>
+
+        <div class="info-box">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Kampala, Uganda</span>
+        </div>
+
+        <a href="https://wa.me/256701020372" target="_blank" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="contact-form">
+        <h2>Send Message</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Subject">
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message 🚀</button>
+        </form>
+    </div>
+
+</div>
+
+</section>
+
+</body>
+</html>

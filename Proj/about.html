@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Freshpick</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">🍹 Freshpick</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <div class="hamburger"></div>
+                <div class="hamburger"></div>
+                <div class="hamburger"></div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="container" style="padding-top: 120px;">
+        <h1 class="section-title">About Freshpick</h1>
+        <p class="section-subtitle" style="max-width: 800px; margin: 0 auto 3rem;">Your destination for fresh, healthy juices and authentic Middle Eastern shawarma</p>
+        
+        <div style="background: white; padding: 3rem; border-radius: 20px; box-shadow: 0 15px 40px rgba(0,0,0,0.1); margin-bottom: 3rem;">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <i class="fas fa-heart" style="font-size: 4rem; color: #ff6b6b;"></i>
+            </div>
+            <h2 style="font-size: 2.5rem; color: #2c5530; margin-bottom: 1rem;">Our Story</h2>
+            <p style="font-size: 1.2rem; color: #666; line-height: 1.8; max-width: 800px; margin: 0 auto;">
+                Freshpick was born from a passion for fresh, healthy ingredients and authentic flavors. 
+                We combine the best of nature's bounty with traditional Middle Eastern cooking techniques 
+                to bring you juices that energize and shawarmas that satisfy.
+            </p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem;">
+            <div class="menu-item" style="text-align: center;">
+                <i class="fas fa-leaf" style="font-size: 4rem; color: #4ecdc4; margin-bottom: 1rem;"></i>
+                <h3>Fresh Ingredients</h3>
+                <p>Only the freshest fruits, vegetables, and premium meats used daily</p>
+            </div>
+            <div class="menu-item" style="text-align: center;">
+                <img src="img/Chicken-Shawarma.jpg" alt=""> 
+                <i class="fas fa-fire" style="font-size: 4rem; color: #ff6b6b; margin-bottom: 1rem;"></i>
+                <h3>Perfectly Grilled</h3>
+                <p>Our shawarma is grilled to perfection using traditional methods</p>
+            </div>
+            <div class="menu-item" style="text-align: center;">
+                <i class="fas fa-clock" style="font-size: 4rem; color: #ffd700; margin-bottom: 1rem;"></i>
+                <h3>Made to Order</h3>
+                <p>Every juice is pressed fresh and every shawarma made when you order</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🍹 Freshpick</h3>
+                    <p>Fresh juices and authentic shawarma made with love every day.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="menu.html">Menu</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> hello@freshpick.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Freshpick. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+        mobileMenu.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

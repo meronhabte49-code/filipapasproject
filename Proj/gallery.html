@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Freshpick</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">🍹 Freshpick</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <div class="hamburger"></div>
+                <div class="hamburger"></div>
+                <div class="hamburger"></div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h1 class="section-title" style="margin-top: 100px;">Gallery</h1>
+        <p class="section-subtitle">Taste the freshness through our photos</p>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item" style="background-image: linear-gradient(45deg, #ff6b6b, #ffd93d);">
+                <div class="gallery-overlay">
+                    <img src="img/sharma.jpg" alt="">
+                    <h3>Chicken Shawarma</h3>
+                    <p>Perfectly grilled perfection</p>
+                </div>
+            </div>
+        </div>
+        <div class="gallery-grid">
+
+    <!-- Chicken Shawarma -->
+    <div class="gallery-item">
+        <img src="img/Chicken-Shawarma.jpg" alt="Chicken Shawarma">
+        <div class="gallery-overlay">
+            <h3>Chicken Shawarma</h3>
+            <p>Perfectly grilled perfection</p>
+        </div>
+    </div>
+
+    <!-- Lemonade -->
+    <div class="gallery-item">
+        <img src="img/lemonade.jpg" alt="Fresh Lemonade">
+        <div class="gallery-overlay">
+            <h3>Fresh Lemonade</h3>
+            <p>Refreshing and zesty</p>
+        </div>
+    </div>
+
+    <!-- Green Detox -->
+    <div class="gallery-item">
+        <img src="img/R.jpg" alt="Green Detox Juice">
+        <div class="gallery-overlay">
+            <h3>Green Detox</h3>
+            <p>Healthy and delicious</p>
+        </div>
+    </div>
+
+    <!-- Carrot Juice -->
+    <div class="gallery-item">
+        <img src="img/lemonade.jpg" alt="Carrot Ginger Juice">
+        <div class="gallery-overlay">
+            <h3>Carrot Ginger Juice</h3>
+            <p>Natural energy boost</p>
+        </div>
+    </div>
+
+    <!-- Berry Juice -->
+    <div class="gallery-item">
+        <img src="img/berry.jpg" alt="Berry Blast">
+        <div class="gallery-overlay">
+            <h3>Berry Blast</h3>
+            <p>Antioxidant powerhouse</p>
+        </div>
+    </div>
+
+    <!-- Beef Shawarma -->
+    <div class="gallery-item">
+        <img src="img/beef.jpg" alt="Beef Shawarma">
+        <div class="gallery-overlay">
+            <h3>Beef Shawarma</h3>
+            <p>Tender and flavorful</p>
+        </div>
+    </div>
+
+</div>
+    </section>
+
+    <!-- Footer (same as others) -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🍹 Freshpick</h3>
+                    <p>Fresh juices and authentic shawarma made with love every day.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="menu.html">Menu</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> +256701020372</p>
+                    <p><i class="fas fa-envelope"></i> hello@freshpick.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Freshpick. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+        mobileMenu.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
